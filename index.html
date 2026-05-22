@@ -1,0 +1,44 @@
+# index.html
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de Dibujar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="toolbar">
+  <h1>🎨 Juego de Dibujar</h1>
+
+  <div class="controls">
+    <input type="color" id="colorPicker" value="#000000">
+
+    <input type="range" id="brushSize" min="1" max="50" value="5">
+
+    <button id="brushBtn">🖊️ Boli</button>
+    <button id="highlighterBtn">🟨 Subrayador</button>
+    <button id="eraserBtn">🩹 Goma</button>
+
+    <button id="lineBtn">📏 Línea</button>
+    <button id="rectBtn">⬛ Rectángulo</button>
+    <button id="squareBtn">🟦 Cuadrado</button>
+    <button id="circleBtn">⚪ Círculo</button>
+
+    <button id="undoBtn">↩️ Atrás</button>
+    <button id="redoBtn">↪️ Adelante</button>
+
+    <button id="clearBtn">🗑️ Borrar Todo</button>
+    <button id="saveBtn">💾 Guardar</button>
+  </div>
+</div>
+
+<canvas id="drawingCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
+
